@@ -1,5 +1,5 @@
 ## Team
 
-Chris Rolfe - Leader - cjrolfe``
+Chris Rolfe - Leader - cjrolfe
 
 ## Project Team Accomplishments
