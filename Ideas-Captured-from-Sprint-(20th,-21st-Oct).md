@@ -30,28 +30,28 @@
 
 1. Continue to gather needs/use-cases from organizations/shelters
 1. Multi-Site Support
-1. > Risk not being accessible to larger organizations without this support
-1. > Could the sites be entered as Accounts the animals look up to? Internal Organizations vs. External Organizations. Could have account hierarchy with out of box functionality. 
+> 1. Risk not being accessible to larger organizations without this support
+> 1. Could the sites be entered as Accounts the animals look up to? Internal Organizations vs. External Organizations. Could have account hierarchy with out of box functionality. 
 1. Foster Functionality Enhancements
-1. > Create a separate object or identifier on Contact/Lead record? 
-1. >> Would allow proactive automation/matching. Match fosters to available animals or even programs/trainings based on foster/contact’s information
-1. > Foster Process - external user journey flow
-1. > Allow foster to update information online
+> 1. Create a separate object or identifier on Contact/Lead record? 
+>> 1. Would allow proactive automation/matching. Match fosters to available animals or even programs/trainings based on foster/contact’s information
+> 1. Foster Process - external user journey flow
+> 1. Allow foster to update information online
 1. Adoption Flow Enhancements
-1. > Allow external users to start adoption, submit application, upload files, etc
-1. > Setting criteria for a given animal based on external user info to flag  (ex. Animal A needs no children in the house).
+> 1. Allow external users to start adoption, submit application, upload files, etc
+> 1. Setting criteria for a given animal based on external user info to flag  (ex. Animal A needs no children in the house).
 1. Document how other existing products can be used with animal shelter pack to get a full 360 suite of functionality
-1. > Programs, Services delivered - PMM (free)
-1. > Donations, Grants, etc - NPSP (free)
-1. > Call Centres, Chat Bots - Service Cloud (paid)
-1. > External User Flows - Experience Cloud
+> 1. Programs, Services delivered - PMM (free)
+> 1. Donations, Grants, etc - NPSP (free)
+> 1. Call Centres, Chat Bots - Service Cloud (paid)
+> 1. External User Flows - Experience Cloud
 1. Digital Experience Framework
-1. > LWC Components to support external user flows
-1. >> Customer can drag and drop to build own sites
-1. >>> Adoption application progress/process
-1. >>> Available animals (images and details)
-1. >>> Fostering application progress/process
-1. >>> Donate page
-1. >>> Can provide interests, experience, availability, locations, etc
+> 1. LWC Components to support external user flows
+>> 1. Customer can drag and drop to build own sites
+>>> 1. Adoption application progress/process
+>>> 1. Available animals (images and details)
+>>> 1. Fostering application progress/process
+>>> 1. Donate page
+>>> 1. Can provide interests, experience, availability, locations, etc
 
 
