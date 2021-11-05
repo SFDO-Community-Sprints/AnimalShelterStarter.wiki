@@ -54,4 +54,10 @@
 >>> 1. Donate page
 >>> 1. Can provide interests, experience, availability, locations, etc
 
-
+## Technical Considerations
+1. Convert Process Builders to Record-Triggered Flows
+> 1. Consider using before apex trigger for same-record updates (ex. Location trigger - sublow of Animal - Block Capacity Calculations)
+1. Consider replacing custom aura components (lightning datatable) with single related lists in page builder for Animal record page when Intelligent Related Lists is delivered (currently scheduled for Spring 22).
+1. Make decisions on global picklist vs. separate objects with regards to Animal Types and Animal Breed (high volume of options). 
+1. Remove references to “%%%NAMESPACED_ORG%%%” in apex. Code in a managed package does not need to use the namespace to refer to other packaged components (fields, objects). 
+1. “Animal Actions” object - what’s the benefit of having its own object vs. just using tasks and/or events with custom fields added to them?
