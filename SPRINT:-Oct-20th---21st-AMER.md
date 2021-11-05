@@ -11,7 +11,7 @@ Lauren Beller  | Contributor   | [lbeller](https://github.com/lbeller)
 
 
 ## Project Team Accomplishments
-* Created Google Document ([Document Here])
+* Created Google Document [Document Here](https://docs.google.com/document/d/1qxbMTGxnCODuDIiuzBiax3R9C2Ak3_sCN6sNItv7OK0/edit)
     * Noted/brainstormed the potential needs of an animal shelter
     * Prioritized and detailed desired future features
     * Documented technical decisions to consider
